@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Samruddhi Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#020617;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+max-width:600px;
+opacity:0.8;
+}
+
+/* PROJECTS */
+
+.projects{
+padding:80px 8%;
+}
+
+.projects h2{
+text-align:center;
+margin-bottom:40px;
+font-size:34px;
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+/* PROJECT CARD */
+
+.card{
+background:#1e293b;
+border-radius:15px;
+overflow:hidden;
+text-decoration:none;
+color:white;
+transition:0.4s;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+transition:0.5s;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.arrow{
+font-size:22px;
+float:right;
+transition:0.3s;
+}
+
+.card:hover .arrow{
+transform:translateX(8px);
+color:#38bdf8;
+}
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+opacity:0.7;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Samruddhi</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#about">About</a>
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<h1>Hi I'm <span>Samruddhi</span></h1>
+
+<p>
+Engineering student exploring programming, embedded systems and innovative technology.
+</p>
+
+</section>
+
+
+<section class="projects" id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-grid">
+
+<a class="card" href="https://github.com/samrudddhi-0910/SkillVerse---C---Project" target="_blank">
+
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+
+<div class="card-content">
+
+<h3>SkillVerse</h3>
+<p>C learning platform</p>
+
+<span class="arrow">→</span>
+
+</div>
+
+</a>
+
+
+<a class="card" href="https://github.com/samrudddhi-0910/Harvest-Blue-" target="_blank">
+
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef">
+
+<div class="card-content">
+
+<h3>Harvest Blue</h3>
+<p>Smart agriculture project</p>
+
+<span class="arrow">→</span>
+
+</div>
+
+</a>
+
+
+<a class="card" href="https://github.com/samrudddhi-0910/WOMEN-SAFETY.." target="_blank">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+<div class="card-content">
+
+<h3>Women Safety</h3>
+<p>Women security technology</p>
+
+<span class="arrow">→</span>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+
+<section class="about" id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a first-year engineering student passionate about coding, AI, embedded systems. I enjoy building projects.
+</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Samruddhi Sawant</p>
+
+</footer>
+
+</body>
+</html>
